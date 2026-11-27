@@ -1,140 +1,153 @@
 # Assignment 4 Presentation Script
 
-## Introduction — 1 Minute
+## Introduction
 
-Hello, my name is Daniah Aljufri, and I am an Integrated Design student at King Fahd University of Petroleum and Minerals.
+[Show Slide 1]
 
-This project is my final personal portfolio web application. It brings together my previous portfolio work and extends it with interactive features, responsive design, project media, and a more polished visual identity.
+Hello everyone.
 
-The portfolio presents four projects:
+My name is Daniah Aljufri, and this is my final personal portfolio web application for Assignment 4.
 
-- Still There
-- One More Patient
-- Decorator Crab
-- Out of the Picture
+I created this website to present my creative work in an organized and interactive way. My interests include 3D modeling, animation, game design, product design, crafts, and visual storytelling.
 
-My goal was to create a website that presents my work clearly while also reflecting my interest in visual storytelling, 3D design, animation, game design, and creative making.
+The website was built using HTML, CSS, and JavaScript, and it was deployed using GitHub Pages.
 
-## Website Demonstration — 3 to 4 Minutes
+## Project Overview
 
-First, I will show the hero section and the visual identity of the website.
+[Show Slide 2]
 
-The navigation allows users to move between the About, Work, and Contact sections.
+The website includes four projects:
 
-The website includes a light and dark mode button. The selected theme is saved using localStorage, so the preference remains when the user returns to the website.
+Still There, which is a 3D animation project.
 
-The website also includes a visitor greeting and a visit-duration counter.
+One More Patient, which is a psychological horror game.
 
-In the About section, I introduce myself as an Integrated Design student and explain the areas I work with, including 3D modeling, animation, filmmaking, game design, and crafts.
+Decorator Crab, which is a product design and 3D modeling project.
 
-In the Work section, the user can filter the projects by category, including 3D, Game, and Product.
+Out of the Picture, which is a gallery and environment concept.
 
-The projects can also be sorted by newest, oldest, or alphabetical order.
+The main features include project overlays, filtering, sorting, dark mode, full-screen project boards, video links, a contact form, and a GitHub repositories section.
 
-The first project is Still There. Its button opens the animation video through Google Drive.
+## Website Demonstration
 
-The second project is One More Patient. Its button opens the gameplay video through Google Drive.
+[Open the live website]
 
-The third project is Decorator Crab. Its button opens the visual project details and process poster.
+This is the home page of my portfolio.
 
-The fourth project is Out of the Picture. It presents a 3D gallery concept about a neglected home, with the palm tree acting as a symbol of memory, belonging, and the foundation of home.
+The navigation links take the visitor to the About, Work, and Contact sections. These links use HTML anchor elements connected to section IDs.
 
-The website also includes creative interactions. When the mouse moves, small four-point stars appear. The project images have hover movement, and the fourth project uses a scroll reveal animation.
+[Click the Dark mode button]
 
-The GitHub section loads public repositories from my GitHub profile using the GitHub API.
+This button changes the website between light mode and dark mode.
 
-If the API is loading, the website displays a loading message. If the request fails, the website displays a helpful error message instead of breaking.
+JavaScript adds or removes the dark theme class, while localStorage saves the visitor’s theme preference.
 
-The Contact section includes a validated form. The user must enter a valid name, email address, and message before receiving a success message.
+[Open the About section]
 
-## Technical Deep Dive — 1 to 2 Minutes
+This is the About section. It introduces me as an Integrated Design student and shows my main skills.
 
-The application was created using HTML, CSS, and JavaScript.
+[Scroll to the Work section]
 
-The HTML file contains the structure of the page, project cards, contact form, modal, and navigation.
+This is the selected work section.
 
-The CSS file controls the visual design, responsive layout, dark mode, animations, hover effects, and mobile behavior.
+Each project card contains an image, category, title, description, and a View Project button.
 
-The JavaScript file manages the interactive features.
+[Open the Filter menu]
 
-The main technical features include:
+The filter allows visitors to show projects by category, such as 3D, Game, or Product.
 
-- LocalStorage for theme and visitor information.
-- JavaScript filtering and sorting.
-- Project modal interactions.
-- Google Drive video previews.
-- Contact form validation.
-- GitHub API integration.
-- Error handling.
-- Intersection Observer for scroll reveal animations.
-- Creative cursor effects.
+JavaScript reads the category of each project and displays only the matching cards.
 
-One of the main challenges was connecting the project cards to different types of content. Some projects use videos, while others use posters or project boards. I handled this by using project-specific data in JavaScript and displaying the correct media for each project.
+[Open the Sort menu]
 
-Another challenge was handling external content. Google Drive videos and GitHub API requests may not always work. To prevent the website from breaking, I added fallback messages and poster images.
+The sorting menu can organize the projects by newest, oldest, or alphabetical order.
 
-## Resolved Challenges
+The selected filter also changes colour to show the active choice.
 
-The main challenges that were resolved include:
+## Project Overlays
 
-- Correcting broken image paths.
-- Supporting different project media types.
-- Adding project filtering and sorting.
-- Preserving the selected theme.
-- Validating the contact form.
-- Handling GitHub API errors.
-- Making the website responsive.
-- Adding keyboard-friendly modal behavior.
-- Creating a clear project structure.
+[Open Still There]
 
-## Unresolved Issues
+This is Still There. It is a 3D animation about a sock that falls under a wardrobe and discovers a small world made from lost objects.
 
-The contact form is currently front-end only. It validates the information but does not send a real email because there is no backend service connected.
+[Click View Project]
 
-The GitHub API also depends on an internet connection and GitHub availability.
+When I click View Project, JavaScript opens an overlay with the project board, title, description, and project information.
 
-The Google Drive videos depend on the correct sharing permission.
+[Click the project board]
+
+The board can be clicked to open it in a larger full-screen view. CSS controls the size and position of the image, and JavaScript adds the full-screen class.
+
+[Click Watch Animation]
+
+This button opens the animation video in a new tab.
+
+The video is hosted on Google Drive. I connected it to the website using a Google Drive preview link.
+
+[Close the overlay and open One More Patient]
+
+This is One More Patient, a psychological horror game about a medical student inside an abandoned hospital.
+
+It uses the same overlay structure, but it has a different project board and gameplay video.
+
+[Click Watch Gameplay]
+
+This button opens the gameplay recording in a new tab.
+
+[Open Decorator Crab]
+
+This is Decorator Crab, a marine-inspired jewellery organiser combining product design, 3D modeling, and crafts.
+
+Its board already includes the process, sketches, modeling, and final product, so the board is shown as the main documentation.
+
+[Open Out of the Picture]
+
+This is Out of the Picture, a gallery concept about a neglected home.
+
+The project board shows the concept, elements, sketches, timeline, and final render.
+
+## Contact and GitHub Features
+
+[Open the Contact section]
+
+This is the Contact section.
+
+The form checks that the name, email, and message fields are completed. JavaScript is used to validate the form before submission.
+
+[Open the GitHub section]
+
+This section loads my public GitHub repositories.
+
+I used the JavaScript fetch function to request data from the GitHub API. The website also shows loading and error messages if the request does not work.
+
+## Technical Implementation
+
+[Show Slide 4]
+
+HTML was used to create the structure of the website and the project cards.
+
+CSS was used for the layout, colours, responsive design, themes, buttons, animations, and overlays.
+
+JavaScript controls the project overlays, filtering, sorting, dark mode, form validation, full-screen images, visitor state, and GitHub API.
+
+The website also uses media queries so that the layout works on smaller screens and mobile devices.
+
+[Show a short code screenshot]
+
+Each project card has information such as its category, year, title, image path, and project ID.
+
+JavaScript uses this information to open the correct project details when the visitor clicks View Project.
+
+## Challenges and AI Use
+
+[Show Slide 5]
+
+One challenge was connecting the correct images and videos to each project.
+
+Another challenge was making the project boards fully visible inside the overlay. I solved this by using object-fit contain and a full-screen image viewer.
+
+I used ChatGPT as an AI assistant for coding support, debugging, documentation, layout ideas, and GitHub guidance.
+
+I reviewed, modified, and tested the suggestions myself. I also changed the project content and links to match my own work.
 
 ## Future Improvements
-
-In the future, I would like to:
-
-- Connect the contact form to a real backend.
-- Add a downloadable CV.
-- Add more detailed project case studies.
-- Add project search.
-- Add analytics.
-- Add more project videos.
-- Add a mobile navigation menu.
-- Add a content management system.
-- Improve the deployment workflow.
-
-## AI Integration
-
-ChatGPT was used during the assignment for planning, code suggestions, debugging, documentation, accessibility improvements, and presentation planning.
-
-I reviewed and modified the suggestions to match my own projects and design decisions.
-
-The AI usage is documented in:
-
-`docs/ai-usage-report.md`
-
-The complete AI conversations and intermediate artifacts will be submitted separately in the required AI Evidence ZIP.
-
-## Lessons Learned
-
-This assignment helped me understand how separate front-end technologies work together to create a complete web application.
-
-I learned how to manage state in JavaScript, store data in localStorage, use APIs, validate forms, handle errors, improve accessibility, and prepare a static website for deployment.
-
-I also learned that testing is important because image names, external links, and file paths can affect whether the application works correctly.
-
-## Conclusion — 1 Minute
-
-The final result is a responsive and interactive portfolio website that presents my work in a professional and creative way.
-
-It combines my original projects with new JavaScript interactions, responsive design, external media, API integration, and accessibility improvements.
-
-This project helped me develop both my technical skills and my ability to present creative work through a digital experience.
-
-Thank you.
