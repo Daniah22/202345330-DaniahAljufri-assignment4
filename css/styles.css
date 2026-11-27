@@ -1,0 +1,931 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --ink: #171717;
+  --muted: #77736d;
+  --paper: #f4f1eb;
+  --accent: #ff633d;
+  --yellow: #e9e36a;
+  --line: #d8d3ca;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Manrope, Arial, sans-serif;
+  transition: 0.3s;
+}
+
+.container {
+  width: min(1160px, calc(100% - 48px));
+  margin: auto;
+}
+
+/* Accessibility */
+
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: -100px;
+  z-index: 30;
+  padding: 10px;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Navigation */
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.brand {
+  margin-right: auto;
+  color: var(--ink);
+  font-size: 1.7rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a,
+.text-link {
+  color: var(--ink);
+  font-size: 0.83rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-links a:hover,
+.text-link:hover {
+  color: var(--accent);
+}
+
+button,
+select {
+  font: inherit;
+  cursor: pointer;
+}
+
+.theme-toggle {
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.72rem;
+}
+
+/* Hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  min-height: 650px;
+}
+
+.kicker,
+.section-label,
+.project-type {
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.visitor-greeting {
+  min-height: 1.2em;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.visit-time {
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.7rem;
+}
+
+.visit-time strong {
+  color: var(--accent);
+}
+
+h1 {
+  max-width: 800px;
+  margin: 18px 0 28px;
+  font-size: clamp(3.1rem, 7.5vw, 7.3rem);
+  letter-spacing: -0.08em;
+  line-height: 0.95;
+}
+
+h1 em,
+h2 em {
+  color: var(--accent);
+  font-style: normal;
+}
+
+.hero-text {
+  max-width: 530px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 32px;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 40px;
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.62rem;
+  text-transform: uppercase;
+}
+
+.hero-meta span {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 19px;
+  border: 0;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.primary {
+  background: var(--ink);
+  color: white;
+}
+
+.primary:hover {
+  background: var(--accent);
+}
+
+.hero-art {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  background: var(--yellow);
+}
+
+.art-circle {
+  position: absolute;
+  top: 12%;
+  right: 18%;
+  color: var(--accent);
+  font-size: 15rem;
+  line-height: 1;
+}
+
+.art-circle::before {
+  content: "✦";
+}
+
+.art-line {
+  position: absolute;
+  top: 29%;
+  right: -14%;
+  width: 390px;
+  height: 390px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+}
+
+.art-note {
+  position: absolute;
+  bottom: 28px;
+  left: 28px;
+  font-family: "DM Mono", monospace;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+/* About */
+
+.section-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  padding: 125px 0;
+  border-top: 1px solid var(--line);
+}
+
+.section-grid h2,
+.work h2,
+.contact h2,
+.github-section h2,
+.final-note h2 {
+  margin: 0 0 30px;
+  font-size: clamp(2rem, 4vw, 4rem);
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.section-grid p:not(.section-label),
+.project-info p,
+.contact p,
+.github-section > div > p,
+.final-note p {
+  max-width: 650px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.skills span {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  font-size: 0.72rem;
+}
+
+/* Work */
+
+.work {
+  padding: 30px 0 100px;
+}
+
+.work-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 18px;
+}
+
+.work-heading h2 {
+  max-width: 480px;
+  margin: 0;
+}
+
+.work-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.work-controls label {
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+}
+
+.work-controls select {
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  background: transparent;
+  padding: 9px 12px;
+  color: var(--ink);
+}
+
+.project-count {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.7rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px 22px;
+}
+
+.project-card {
+  overflow: hidden;
+}
+
+.project-card[hidden] {
+  display: none;
+}
+
+.image-card {
+  position: relative;
+  height: 360px;
+  overflow: hidden;
+  background: #21102f;
+}
+
+.image-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s;
+}
+
+.project-card:hover .image-card img {
+  transform: scale(1.04);
+}
+
+.image-label {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  padding: 7px 9px;
+  background: #171717b8;
+  color: white;
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+}
+
+.project-link {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+.project-link:hover {
+  background: var(--ink);
+  color: white;
+}
+
+.project-info {
+  padding: 22px 0;
+}
+
+.project-info h3 {
+  margin: 9px 0;
+  font-size: 1.35rem;
+}
+
+.project-info p {
+  margin: 0;
+}
+
+.project-type {
+  color: var(--accent) !important;
+}
+
+/* GitHub */
+
+.github-section {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  padding: 100px 0;
+  border-top: 1px solid var(--line);
+}
+
+.github-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.github-card {
+  padding: 18px;
+  border: 1px solid var(--line);
+}
+
+.github-card h3 {
+  overflow-wrap: anywhere;
+  font-size: 0.95rem;
+}
+
+.github-card p {
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.github-card a {
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.repo-language {
+  color: var(--accent) !important;
+  font-family: "DM Mono", monospace;
+  font-size: 0.6rem !important;
+  text-transform: uppercase;
+}
+
+.api-error {
+  color: var(--accent) !important;
+}
+
+/* Final Note */
+
+.final-note {
+  padding: 100px 0;
+  border-top: 1px solid var(--line);
+}
+
+.final-note h2 {
+  max-width: 720px;
+}
+
+/* Contact */
+
+.contact {
+  padding: 105px 0;
+  border-top: 1px solid var(--line);
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  margin-top: 60px;
+}
+
+.contact h2 {
+  font-size: clamp(3rem, 6vw, 6rem);
+}
+
+.email {
+  display: inline-block;
+  margin-top: 18px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid var(--accent);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+label {
+  margin-top: 8px;
+  font-family: "DM Mono", monospace;
+  font-size: 0.66rem;
+  text-transform: uppercase;
+}
+
+input,
+textarea {
+  padding: 13px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  outline: 0;
+  background: transparent;
+  font: inherit;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--accent);
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+form .button {
+  align-self: flex-start;
+  margin-top: 18px;
+}
+
+#formMessage {
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.success {
+  color: #23733d;
+}
+
+.error {
+  color: #d94736;
+}
+
+/* Modal */
+
+.project-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #171717b8;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.25s;
+}
+
+.project-modal.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-content {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow: auto;
+  background: var(--paper);
+}
+
+.modal-media {
+  min-height: 360px;
+  background: #21102f;
+}
+
+.modal-media img,
+.modal-media video,
+.modal-media iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+  object-fit: cover;
+}
+
+.modal-copy {
+  padding: 40px;
+}
+
+.modal-copy h2 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 0.95;
+}
+
+.media-status {
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  z-index: 1;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 2rem;
+}
+
+/* Footer */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+}
+
+/* Creative Cursor */
+
+.cursor-star {
+  position: fixed;
+  z-index: 50;
+  pointer-events: none;
+  color: var(--accent);
+  font-size: 18px;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  animation: star-pop 0.75s ease-out forwards;
+}
+
+@keyframes star-pop {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.7) rotate(0deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -80px) scale(1.5) rotate(90deg);
+  }
+}
+
+@media (pointer: fine) {
+  body {
+    cursor: crosshair;
+  }
+
+  a,
+  button,
+  select {
+    cursor: pointer;
+  }
+}
+
+/* Scroll Reveal */
+
+.reveal-card {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.reveal-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.image-card::after {
+  position: absolute;
+  top: 22px;
+  right: 24px;
+  color: white;
+  content: "✦";
+  font-size: 1.25rem;
+  opacity: 0.8;
+  pointer-events: none;
+  animation: float-star 3s ease-in-out infinite;
+}
+
+@keyframes float-star {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-7px) rotate(20deg);
+  }
+}
+
+/* Dark Mode */
+
+body.dark-mode {
+  --ink: #f4f1eb;
+  --muted: #aaa59d;
+  --paper: #171717;
+  --line: #3b3b3b;
+}
+
+body.dark-mode .hero-art {
+  background: #4f4b26;
+}
+
+body.dark-mode .theme-toggle {
+  color: var(--ink);
+}
+
+body.dark-mode .primary {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Responsive Layout */
+
+@media (max-width: 700px) {
+  .container {
+    width: min(100% - 32px, 560px);
+  }
+
+  .nav {
+    gap: 14px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 0.72rem;
+  }
+
+  .theme-toggle span {
+    display: none;
+  }
+
+  .hero {
+    display: block;
+    padding: 80px 0;
+  }
+
+  .hero-art {
+    height: 300px;
+    margin-top: 60px;
+  }
+
+  .section-grid,
+  .github-section,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .final-note {
+    padding: 80px 0;
+  }
+
+  .work {
+    padding-bottom: 80px;
+  }
+
+  .work-heading {
+    display: block;
+  }
+
+  .work-heading h2 {
+    margin-top: 20px;
+  }
+
+  .project-grid,
+  .github-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .image-card {
+    height: 300px;
+  }
+
+  .project-link {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .contact-layout {
+    gap: 45px;
+    margin-top: 35px;
+  }
+
+  .modal-content {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-media,
+  .modal-media img,
+  .modal-media video,
+  .modal-media iframe {
+    min-height: 220px;
+  }
+
+  footer {
+    font-size: 0.56rem;
+  }
+}
+/* Fix project board overlay */
+.project-modal .modal-content {
+  width: min(1180px, 94vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  align-items: stretch;
+}
+
+.project-modal .modal-media {
+  min-height: 520px;
+  height: 100%;
+  background: #eee9df;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.project-modal .modal-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.project-modal .modal-copy {
+  padding: 58px 54px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--paper);
+}
+
+.project-modal .modal-copy h2 {
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  line-height: 0.95;
+  margin: 20px 0 28px;
+}
+
+.project-modal .modal-copy p {
+  max-width: 520px;
+}
+
+@media (max-width: 850px) {
+  .project-modal .modal-content {
+    width: 92vw;
+    grid-template-columns: 1fr;
+    max-height: 88vh;
+  }
+
+  .project-modal .modal-media {
+    min-height: 360px;
+    max-height: 55vh;
+  }
+
+  .project-modal .modal-copy {
+    padding: 32px 26px 38px;
+  }
+
+  .project-modal .modal-copy h2 {
+    font-size: clamp(2.5rem, 12vw, 4.5rem);
+  }
+}
+
+@media (max-width: 520px) {
+  .project-modal .modal-media {
+    min-height: 260px;
+  }
+
+  .project-modal .modal-copy {
+    padding: 26px 20px 30px;
+  }
+}
+/* Fullscreen project board viewer */
+#modalImage {
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
+}
+
+#modalImage.image-expanded {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  padding: 35px;
+  background: rgba(10, 10, 10, 0.96);
+  cursor: zoom-out;
+}
+
+body.board-expanded {
+  overflow: hidden;
+}
+
+#modalImage.image-expanded::after {
+  content: "Click the image or press Esc to close";
+}

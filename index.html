@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Daniah Aljufri — Integrated Design student, artist, and creative maker."
+  >
+
+  <title>Daniah Aljufri — Artist & Integrated Designer</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#main-content" aria-label="Back to top">
+        D<span>A</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button
+        class="theme-toggle"
+        id="themeButton"
+        type="button"
+        aria-label="Toggle colour theme"
+      >
+        ☼ <span>Light mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="kicker">
+          Integrated Design · Dammam, Saudi Arabia
+        </p>
+
+        <p
+          id="visitorGreeting"
+          class="visitor-greeting"
+          aria-live="polite"
+        ></p>
+
+        <h1>
+          I create <em>playful</em> worlds with a point of view.
+        </h1>
+
+        <p class="hero-text">
+          I’m Daniah, an Integrated Design student and Artist at King Fahd
+          University of Petroleum and Minerals. I’m interested in 3D modeling,
+          animation, filmmaking, game design, and hands-on crafts.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#work">
+            View selected work ↗
+          </a>
+
+          <a class="text-link" href="#contact">
+            Let's talk ↓
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>Final portfolio · Assignment 4</span>
+          <span>Built with HTML, CSS & JavaScript</span>
+        </div>
+
+        <p class="visit-time">
+          You have been exploring for
+          <strong id="visitTimer">0s</strong>.
+        </p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <span class="art-circle"></span>
+        <span class="art-line"></span>
+        <span class="art-note">
+          curious<br>
+          by nature
+        </span>
+      </div>
+    </section>
+
+    <section id="about" class="about container section-grid">
+      <p class="section-label">
+        01 / About me
+      </p>
+
+      <div>
+        <h2>
+          Designing between story, space, material, and play.
+        </h2>
+
+        <p>
+          I am an Integrated Design student at King Fahd University of
+          Petroleum and Minerals, based in Dammam, Saudi Arabia.
+        </p>
+
+        <p>
+          My work moves between digital and physical making. I explore
+          animation, 3D modeling, filmmaking, game design, and crafts. I enjoy
+          transforming ideas into imaginative visual experiences with character
+          and atmosphere.
+        </p>
+
+        <div class="skills">
+          <span>3D modeling</span>
+          <span>Animation</span>
+          <span>Filmmaking</span>
+          <span>Game design</span>
+          <span>Crafts & making</span>
+          <span>Visual storytelling</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="work container">
+      <div class="work-heading">
+        <div>
+          <p class="section-label">
+            02 / Selected work
+          </p>
+
+          <h2>
+            A few things I’ve made.
+          </h2>
+        </div>
+
+        <div class="work-controls">
+          <label for="projectFilter">
+            Filter
+          </label>
+
+          <select id="projectFilter">
+            <option value="all">All projects</option>
+            <option value="3D">3D</option>
+            <option value="Game">Game</option>
+            <option value="Product">Product</option>
+          </select>
+
+          <label for="projectSort">
+            Sort
+          </label>
+
+          <select id="projectSort">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="az">A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <p
+        id="projectCount"
+        class="project-count"
+        aria-live="polite"
+      ></p>
+
+      <div
+        class="project-grid"
+        id="projectGrid"
+      >
+
+        <!-- Still There -->
+        <article
+          class="project-card"
+          data-category="3D"
+          data-year="2024"
+          data-title="Still There"
+        >
+          <div class="project-visual image-card">
+            <img
+              src="assets/images/PROJECT1COVER.png"
+              alt="Still There project cover"
+              loading="lazy"
+            >
+
+            <span class="image-label">
+              3D ANIMATION / BLENDER
+            </span>
+
+            <button
+              class="project-link"
+              type="button"
+              data-project="still-there"
+              aria-label="View Still There project"
+            >
+              View project ↗
+            </button>
+          </div>
+
+          <div class="project-info">
+            <p class="project-type">
+              3D modeling · Rigging · Simulation
+            </p>
+
+            <h3>
+              Still There
+            </h3>
+
+            <p>
+              A 3D animation project about a sock that falls under a wardrobe
+              and discovers a tiny world made from lost objects.
+            </p>
+          </div>
+        </article>
+
+        <!-- One More Patient -->
+        <article
+          class="project-card"
+          data-category="Game"
+          data-year="2024"
+          data-title="One More Patient"
+        >
+          <div class="project-visual image-card">
+            <img
+              src="assets/images/PROJECT2COVER.png"
+              alt="One More Patient project cover"
+              loading="lazy"
+            >
+
+            <span class="image-label">
+              UNITY / GAME DESIGN
+            </span>
+
+            <button
+              class="project-link"
+              type="button"
+              data-project="one-more-patient"
+              aria-label="View One More Patient project"
+            >
+              View project ↗
+            </button>
+          </div>
+
+          <div class="project-info">
+            <p class="project-type">
+              Game design · Environment · Narrative
+            </p>
+
+            <h3>
+              One More Patient
+            </h3>
+
+            <p>
+              A psychological horror game about a medical student who breaks
+              down and begins performing procedures inside an abandoned
+              hospital.
+            </p>
+          </div>
+        </article>
+
+        <!-- Decorator Crab -->
+        <article
+          class="project-card"
+          data-category="Product"
+          data-year="2025"
+          data-title="Decorator Crab"
+        >
+          <div class="project-visual image-card">
+            <img
+              src="assets/images/PROJECT3COVER.png"
+              alt="Decorator Crab project cover"
+              loading="lazy"
+            >
+
+            <span class="image-label">
+              PRODUCT DESIGN / 3D
+            </span>
+
+            <button
+              class="project-link"
+              type="button"
+              data-project="decorator-crab"
+              aria-label="View Decorator Crab project"
+            >
+              View project ↗
+            </button>
+          </div>
+
+          <div class="project-info">
+            <p class="project-type">
+              Product design · 3D modeling · Crafts
+            </p>
+
+            <h3>
+              Decorator Crab
+            </h3>
+
+            <p>
+              A marine-inspired jewellery organiser based on the decorator
+              crab, combining 3D modeling, craft, and hands-on making.
+            </p>
+          </div>
+        </article>
+
+        <!-- Out of the Picture -->
+        <article
+          class="project-card"
+          data-category="3D"
+          data-year="2025"
+          data-title="Out of the Picture"
+        >
+          <div class="project-visual image-card">
+            <img
+              src="assets/images/PROJECT4COVER.png"
+              alt="Out of the Picture project cover"
+              loading="lazy"
+            >
+
+            <span class="image-label">
+              3D VISUALIZATION / GALLERY
+            </span>
+
+            <button
+              class="project-link"
+              type="button"
+              data-project="out-of-the-picture"
+              aria-label="View Out of the Picture project"
+            >
+              View project ↗
+            </button>
+          </div>
+
+          <div class="project-info">
+            <p class="project-type">
+              3D visualization · Environment · Storytelling
+            </p>
+
+            <h3>
+              Out of the Picture
+            </h3>
+
+            <p>
+              A gallery concept about a neglected home, where the palm tree
+              becomes a symbol of memory, belonging, and the foundation of
+              home.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section
+      id="github"
+      class="github-section container"
+    >
+      <div>
+        <p class="section-label">
+          Live from GitHub
+        </p>
+
+        <h2>
+          More things I’m building.
+        </h2>
+
+        <p>
+          These projects are loaded from my public GitHub profile.
+        </p>
+      </div>
+
+      <div
+        id="githubProjects"
+        class="github-grid"
+      >
+        <p>
+          Loading repositories…
+        </p>
+      </div>
+    </section>
+
+    <section class="final-note container">
+      <p class="section-label">
+        A small note
+      </p>
+
+      <h2>
+        This portfolio is a living studio, not a finished shelf.
+      </h2>
+
+      <p>
+        Every project is an experiment in making ideas visible, playable, and
+        worth remembering.
+      </p>
+
+      <a class="text-link" href="#contact">
+        Start a conversation ↗
+      </a>
+    </section>
+
+    <section
+      id="contact"
+      class="contact container"
+    >
+      <p class="section-label">
+        03 / Contact
+      </p>
+
+      <div class="contact-layout">
+        <div>
+          <h2>
+            Have an idea?<br>
+            <em>Let’s make it real.</em>
+          </h2>
+
+          <p>
+            For collaborations, internships, or just a good creative
+            conversation.
+          </p>
+
+          <a
+            class="email"
+            href="mailto:daniah.portfolio@example.com"
+          >
+            daniah.portfolio@example.com ↗
+          </a>
+        </div>
+
+        <form
+          id="contactForm"
+          novalidate
+        >
+          <label for="name">
+            Name
+          </label>
+
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Your name"
+            required
+          >
+
+          <label for="email">
+            Email
+          </label>
+
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          >
+
+          <label for="message">
+            Message
+          </label>
+
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Tell me a little about your idea..."
+            required
+          ></textarea>
+
+          <button
+            class="button primary"
+            type="submit"
+          >
+            Send message ↗
+          </button>
+
+          <p
+            id="formMessage"
+            role="status"
+          ></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Project details modal -->
+  <div
+    class="project-modal"
+    id="projectModal"
+    aria-hidden="true"
+  >
+    <div
+      class="modal-content"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <button
+        class="modal-close"
+        id="modalClose"
+        type="button"
+        aria-label="Close project details"
+      >
+        ×
+      </button>
+
+      <div
+        id="modalMedia"
+        class="modal-media"
+      >
+        <img
+          id="modalImage"
+          src=""
+          alt=""
+        >
+      </div>
+
+      <div class="modal-copy">
+        <p
+          id="modalType"
+          class="project-type"
+        ></p>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+        <p
+          id="mediaStatus"
+          class="media-status"
+          aria-live="polite"
+        ></p>
+
+        <a
+          id="modalLink"
+          class="button primary"
+          href="#"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View project ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="container">
+    <span>
+      © 2025 Daniah Aljufri
+    </span>
+
+    <span>
+      Made with curiosity.
+    </span>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
